@@ -1,3 +1,13 @@
+---
+title: TailGuard
+emoji: 🛡️
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # TailGuard 🛡️ — a pre-trade guardrail agent for Solana long-tail tokens
 
 **Superteam × CoinGecko "Long Tail" Hackathon · AI Agents track**
