@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TailGuard — Solana long-tail pre-trade guardrail agent</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header>
+  <h1>🛡️ TailGuard</h1>
+  <p class="sub">An autonomous guardrail agent for Solana long-tail tokens. Paste a mint — the agent gathers
+  CoinGecko onchain data + Solana mint authorities, scores 8 grounded risk checks, and returns
+  <b>ALLOW / CAUTION / BLOCK</b> with a liquidity-based position cap. Every number cites its source.</p>
+  <div id="mode" class="badge">checking mode…</div>
+</header>
+
+<section class="card">
+  <h2>1 · Pre-trade check</h2>
+  <div class="row">
+    <input id="mint" placeholder="Solana token mint address" size="46">
+    <button id="analyze">Run agent</button>
+    <button id="connect" class="ghost">Connect Phantom (read-only)</button>
+  </div>
+  <div class="row presets">
+    <span>Try:</span>
+    <button data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+    <button data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</button>
+    <button data-mint="So11111111111111111111111111111111111111112">SOL</button>
+    <button data-mint="DEMO111111111111111111111111111111111111111">⚠ risky demo token</button>
+  </div>
+  <div id="result"></div>
+</section>
+
+<section class="card">
+  <h2>2 · Autonomous watch</h2>
+  <p class="sub">The agent re-checks the token on a timer and alerts only when a policy threshold breaks
+  (liquidity −25%, verdict change, mint authority appears). No noise.</p>
+  <div class="row"><button id="watch">Start watching current mint (every 30s)</button>
+  <button id="watchOnce" class="ghost">Single tick</button></div>
+  <ul id="alerts"></ul>
+</section>
+
+<section class="card">
+  <h2>3 · Wallet exposure</h2>
+  <div class="row"><input id="wallet" placeholder="Solana wallet address (blank = demo wallet)" size="46">
+  <button id="scanWallet">Scan wallet</button></div>
+  <div id="walletResult"></div>
+</section>
+
+<section class="card"><h2>Trending Solana pools</h2><div id="trending">…</div></section>
+<footer>Market data by <a href="https://www.coingecko.com/en/api">CoinGecko</a> · Solana data via public RPC (read-only, no signing, no funds) ·
+Demo fixtures are always labelled DEMO and never presented as live.</footer>
+<script src="app.js"></script>
+</body></html>

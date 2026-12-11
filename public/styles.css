@@ -1,0 +1,20 @@
+:root{--bg:#0b1020;--card:#141a30;--ink:#e8ecf8;--mut:#9aa6c7;--acc:#14f195;--warn:#ffb020;--bad:#ff5470;--line:#263056}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:24px;max-width:920px;margin-inline:auto}
+h1{margin:0;font-size:34px}.sub{color:var(--mut)}a{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:18px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+input{background:#0d1330;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;flex:1;min-width:220px}
+button{background:var(--acc);color:#04240f;border:0;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer}
+button.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.presets button{background:#0d1330;color:var(--ink);border:1px solid var(--line);font-weight:500;padding:6px 12px}
+.badge{display:inline-block;border:1px solid var(--warn);color:var(--warn);border-radius:99px;padding:2px 12px;font-size:13px}
+.badge.live{border-color:var(--acc);color:var(--acc)}
+.verdict{font-size:26px;font-weight:800}.ALLOW{color:var(--acc)}.CAUTION{color:var(--warn)}.BLOCK{color:var(--bad)}
+.gauge{height:12px;background:#0d1330;border-radius:99px;overflow:hidden;margin:8px 0}
+.gauge i{display:block;height:100%;background:linear-gradient(90deg,var(--bad),var(--warn),var(--acc))}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+.src{color:var(--mut);font-size:12px}.pass{color:var(--acc)}.warn{color:var(--warn)}.fail{color:var(--bad)}
+.trace{background:#0d1330;border-radius:8px;padding:10px 14px;font:13px ui-monospace,monospace;color:var(--mut)}
+.memo{font-size:17px;background:#0d1330;border-left:4px solid var(--acc);padding:12px 14px;border-radius:0 8px 8px 0}
+ul#alerts{list-style:none;padding:0}ul#alerts li{padding:8px 12px;border:1px solid var(--line);border-radius:8px;margin:6px 0}
+footer{color:var(--mut);font-size:13px;margin:24px 0}
